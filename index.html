@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Guia prático e descomplicado para aprender a usar o Google Antigravity do zero, pensado para quem vem do jornalismo e da comunicação." />
+  <title>Aprendendo Antigravity — Guia Prático sem Tecniquês</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir direto para o conteúdo</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#topo" aria-label="Início do guia Aprendendo Antigravity">
+        <span class="brand-mark" aria-hidden="true">AG</span>
+        <span class="brand-text">
+          <strong>Aprendendo Antigravity</strong>
+          <small>Guia pessoal · Edição sem tecniquês</small>
+        </span>
+      </a>
+
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar modo claro e escuro" title="Alternar tema">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="btn-label">Tema</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+          <span aria-hidden="true">☰</span>
+          <span class="btn-label">Índice</span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="nav-strip" aria-label="Seções do guia">
+      <div class="container nav-links">
+        <a href="#o-que-e">O que é</a>
+        <a href="#onde-usar">Onde usar</a>
+        <a href="#o-que-fazer">O que dá para fazer</a>
+        <a href="#comandos">Atalhos (/)</a>
+        <a href="#como-pedir">Como pedir</a>
+        <a href="#limitacoes">Limitações</a>
+        <a href="#glossario">Glossário</a>
+        <a href="#checklist">Primeiros passos</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section id="topo" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Manual de redação para IA · Feito para começar leve</p>
+          <h1>Entenda o Antigravity sem precisar virar programador</h1>
+          <p class="lead">
+            Pense no Antigravity como um <strong>assistente de produção digital</strong> sentado ao seu lado na redação.
+            Você dá a pauta, define o tom e aprova o resultado; ele lê arquivos, organiza pastas, cria páginas,
+            confere o visual no navegador e automatiza tarefas repetitivas.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#o-que-fazer">Ver o que ele faz na prática</a>
+            <a class="btn btn-secondary" href="#limitacoes">Ir direto para as limitações</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumo rápido em 3 pontos">
+          <p class="card-kicker">Em 30 segundos</p>
+          <ul class="summary-list">
+            <li>
+              <span class="badge badge-blue">1. Você é o editor-chefe</span>
+              <p>O Antigravity executa o trabalho braçal, mas você define o objetivo, confere os fatos e decide o que vai ao ar.</p>
+            </li>
+            <li>
+              <span class="badge badge-green">2. Ele age de verdade</span>
+              <p>Ao contrário de um chat comum que só responde texto, ele abre arquivos, edita projetos, testa no navegador e organiza código.</p>
+            </li>
+            <li>
+              <span class="badge badge-amber">3. Tem limites claros</span>
+              <p>Memória por conversa é finita, ele pode errar detalhes se não tiver fonte e nunca pula bloqueios humanos como CAPTCHA.</p>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="search-band" aria-label="Busca rápida no guia">
+      <div class="container">
+        <div class="search-box">
+          <label for="guide-search" class="sr-only">Buscar comando, termo ou dúvida</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="guide-search"
+            type="search"
+            placeholder="Busque algo rápido: ex. /plan, contexto, voz, erro, navegador, cota..."
+            autocomplete="off"
+          />
+          <button id="clear-search" class="clear-btn" type="button" hidden>Limpar</button>
+        </div>
+        <p id="search-status" class="search-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- 1. O QUE É -->
+    <section id="o-que-e" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-tag">01 · A ideia central</p>
+          <h2>Qual é a diferença entre um chat comum e um agente?</h2>
+          <p class="section-intro">
+            Se você já usou o Gemini ou outro chat de IA, conhece o modelo de “perguntar e copiar a resposta”.
+            O Antigravity vai um passo além: ele funciona como um <strong>agente</strong>.
+          </p>
+        </header>
+
+        <div class="compare-cards">
+          <article class="card">
+            <h3>Chat comum (só conversa)</h3>
+            <p>Você faz uma pergunta, ele devolve um bloco de texto ou sugestão. Quem precisa abrir a pasta, criar o arquivo, colar, testar e descobrir onde deu erro é você.</p>
+          </article>
+
+          <article class="card card-highlight">
+            <h3>Antigravity (conversa + mão na massa)</h3>
+            <p>Você explica o que precisa e ele percorre um ciclo real de produção:</p>
+            <ol class="loop-list">
+              <li><strong>Apura o cenário:</strong> lê seus arquivos, anotações e regras do projeto.</li>
+              <li><strong>Traça a pauta:</strong> decide quais passos precisa seguir.</li>
+              <li><strong>Executa:</strong> cria ou edita arquivos, roda comandos e consulta ferramentas conectadas.</li>
+              <li><strong>Confere o resultado:</strong> lê se houve erro ou abre o navegador para ver a tela.</li>
+              <li><strong>Entrega para sua revisão:</strong> mostra o que mudou para você aprovar ou ajustar.</li>
+            </ol>
+          </article>
+        </div>
+
+        <div class="callout callout-tip">
+          <strong>Analogia do jornalismo:</strong>
+          <span>
+            Um chat comum é como pedir uma dica por telefone. O Antigravity é um repórter-produtor na sua equipe:
+            ele vai a campo nos arquivos, monta a matéria, confere a diagramação e traz a prova de página para você fechar a edição.
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ONDE USAR -->
+    <section id="onde-usar" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-tag">02 · Onde você conversa com ele</p>
+          <h2>As interfaces do Antigravity (e por qual começar)</h2>
+          <p class="section-intro">
+            Você não precisa usar todas as versões. Escolha a porta de entrada mais confortável para a sua rotina.
+          </p>
+        </header>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="pill pill-recommended">Comece por aqui</span>
+            <h3>Antigravity App (Desktop)</h3>
+            <p>
+              É o aplicativo principal no computador. Tem visual limpo, caixa de mensagem, histórico de projetos,
+              botão de voz e painel lateral para acompanhar o que o agente está fazendo.
+            </p>
+            <p class="note">
+              <strong>Dica de ouro:</strong> ao configurar uma conta pessoal, escolha o perfil
+              <em>Knowledge Work</em> (Trabalho do Conhecimento) — o visual fica mais amigável para pesquisa, texto e criação sem excesso de menus técnicos.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="pill">Sem digitar muito</span>
+            <h3>Modo Voz e Ditado</h3>
+            <p>
+              No App você pode usar de dois jeitos:
+            </p>
+            <ul class="clean-list">
+              <li><strong>Modo Voz (ao vivo):</strong> você conversa como numa chamada e orienta o agente enquanto ele trabalha.</li>
+              <li><strong>Ditado (<kbd>Ctrl</kbd> + <kbd>M</kbd>):</strong> você fala, ele transcreve na caixa de texto e você revisa antes de enviar.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="pill">Opcional para depois</span>
+            <h3>Antigravity IDE e Terminal (CLI)</h3>
+            <p>
+              O <strong>IDE</strong> é um editor de código completo (parecido com o VS Code), e o <strong>CLI</strong> (<code>agy</code>)
+              funciona por linha de comando no terminal. Só valem a pena se você quiser mexer diretamente no código linha por linha.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. O QUE DÁ PARA FAZER -->
+    <section id="o-que-fazer" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-tag">03 · Na prática</p>
+          <h2>O que você consegue fazer com ele no dia a dia</h2>
+          <p class="section-intro">
+            Mesmo sem saber programação, dá para tirar muito proveito em projetos editoriais, comunicação, pesquisa e sites próprios.
+          </p>
+        </header>
+
+        <div class="grid-2">
+          <article class="card searchable" data-keywords="site pagina html css github pages vercel publicar portfolio">
+            <h3>1. Criar e publicar sites do zero</h3>
+            <p>
+              Você descreve a ideia — um guia, um portal de notícias, um portfólio ou uma página especial — e ele cria os arquivos,
+              cuida do visual para celular e ajuda a publicar no GitHub Pages ou na Vercel.
+            </p>
+            <p class="example-line"><em>Ex.: “Crie uma página limpa para leitura no celular com três seções e envie para o meu repositório.”</em></p>
+          </article>
+
+          <article class="card searchable" data-keywords="texto pauta redacao jornalismo roteiro legenda redes sociais revisar">
+            <h3>2. Produzir, adaptar e revisar textos</h3>
+            <p>
+              Pode transformar uma reportagem longa em roteiro de vídeo, fios para redes sociais, legenda curta para WhatsApp ou newsletter,
+              mantendo a precisão factual e o tom que você definir.
+            </p>
+            <p class="example-line"><em>Ex.: “Leia esse documento e transforme em 3 sugestões de legenda direta para Instagram.”</em></p>
+          </article>
+
+          <article class="card searchable" data-keywords="pdf arquivo pasta pesquisar resumir cruzar fontes documentos">
+            <h3>3. Ler pastas inteiras e cruzar fontes</h3>
+            <p>
+              Em vez de abrir vinte PDFs ou arquivos de texto na mão, você aponta uma pasta e pede para ele encontrar datas,
+              comparar documentos, montar uma tabela ou resumir pontos principais.
+            </p>
+            <p class="example-line"><em>Ex.: “Confira os arquivos desta pasta e liste o que mudou de uma versão para outra.”</em></p>
+          </article>
+
+          <article class="card searchable" data-keywords="navegador browser print screenshot testar celular layout visual">
+            <h3>4. Conferir o visual no navegador (como um leitor)</h3>
+            <p>
+              Com o comando <code>/browser</code>, ele abre o site de verdade, testa botões, tira capturas de tela e verifica
+              se alguma caixa ficou cortada no celular ou se há erros escondidos.
+            </p>
+            <p class="example-line"><em>Ex.: “Abra a página no navegador e confira se dá para ler bem numa tela de celular.”</em></p>
+          </article>
+
+          <article class="card searchable" data-keywords="regras manual redacao estilo gemini.md memoria aprender /learn">
+            <h3>5. Ensinar o seu “Manual de Redação”</h3>
+            <p>
+              Você pode salvar <strong>Regras (Rules)</strong> dizendo como gosta de trabalhar: sempre responder em português,
+              priorizar leitura no celular, manter tom neutro e separar projetos diferentes. Assim você não precisa repetir tudo a cada conversa.
+            </p>
+            <p class="example-line"><em>Dica: use <code>/learn</code> sempre que corrigir algo e quiser que ele lembre nas próximas vezes.</em></p>
+          </article>
+
+          <article class="card searchable" data-keywords="plugins google drive docs canva wordpress agenda automacao schedule">
+            <h3>6. Conectar ferramentas que você já usa</h3>
+            <p>
+              Por meio de <strong>Plugins e MCP</strong>, o Antigravity conversa com Google Drive, Docs, Planilhas, Agenda, Canva,
+              WordPress e outros serviços — além de permitir agendar tarefas recorrentes com <code>/automation</code> ou <code>/schedule</code>.
+            </p>
+            <p class="example-line"><em>Ex.: conectar ao Google Drive para resumir um documento sem baixar nada manualmente.</em></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ATALHOS / COMANDOS -->
+    <section id="comandos" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-tag">04 · Atalhos úteis</p>
+          <h2>Comandos com barra (<code>/</code>) e menções (<code>@</code>)</h2>
+          <p class="section-intro">
+            Na caixa de mensagem, digite <strong><code>/</code></strong> para abrir atalhos prontos ou <strong><code>@</code></strong> para apontar um arquivo específico.
+            Você não precisa decorar todos: comece pelos marcados como essenciais.
+          </p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar comandos por momento de uso">
+          <button class="filter-btn is-active" type="button" data-filter="all">Todos</button>
+          <button class="filter-btn" type="button" data-filter="planejar">Antes de começar</button>
+          <button class="filter-btn" type="button" data-filter="conferir">Durante e conferência</button>
+          <button class="filter-btn" type="button" data-filter="organizar">Organizar conversa</button>
+          <button class="filter-btn" type="button" data-filter="avancado">Avançado (quando precisar)</button>
+        </div>
+
+        <div class="commands-grid">
+          <article class="cmd-card searchable" data-category="planejar" data-keywords="/plan plano antes editar">
+            <div class="cmd-top">
+              <code class="cmd-name">/plan</code>
+              <button class="copy-btn" type="button" data-copy="/plan ">Copiar</button>
+            </div>
+            <h3>Fechar a pauta antes de mexer</h3>
+            <p>O agente lê o que existe, tira dúvidas e mostra um plano passo a passo para você aprovar antes de editar qualquer arquivo.</p>
+          </article>
+
+          <article class="cmd-card searchable" data-category="planejar" data-keywords="/grill-me perguntas entrevista alinhar">
+            <div class="cmd-top">
+              <code class="cmd-name">/grill-me</code>
+              <button class="copy-btn" type="button" data-copy="/grill-me ">Copiar</button>
+            </div>
+            <h3>Entrevista rápida para alinhar ideias</h3>
+            <p>Em vez de tentar adivinhar o que você quer, o agente faz perguntas curtas uma por vez, já sugerindo uma opção recomendada.</p>
+          </article>
+
+          <article class="cmd-card searchable" data-category="organizar" data-keywords="/btw duvida rapida pergunta paralela">
+            <div class="cmd-top">
+              <code class="cmd-name">/btw</code>
+              <button class="copy-btn" type="button" data-copy="/btw ">Copiar</button>
+            </div>
+            <h3>Pergunta de corredor</h3>
+            <p>Abre uma aba rápida de leitura para tirar uma dúvida paralela sem interromper nem bagunçar o histórico principal da conversa.</p>
+          </article>
+
+          <article class="cmd-card searchable" data-category="organizar" data-keywords="/compact resumir limpar memoria contexto longa">
+            <div class="cmd-top">
+              <code class="cmd-name">/compact</code>
+              <button class="copy-btn" type="button" data-copy="/compact ">Copiar</button>
+            </div>
+            <h3>Enxugar conversa longa</h3>
+            <p>Resume tudo o que já foi decidido até aqui em um ponto de apoio e libera espaço na memória para continuar sem perder qualidade.</p>
+          </article>
+
+          <article class="cmd-card searchable" data-category="conferir" data-keywords="/browser navegador testar visual screenshot">
+            <div class="cmd-top">
+              <code class="cmd-name">/browser</code>
+              <button class="copy-btn" type="button" data-copy="/browser ">Copiar</button>
+            </div>
+            <h3>Olhar o site no navegador</h3>
+            <p>Manda um agente especializado abrir a página, clicar, verificar erros no console e mostrar imagens do que aparece na tela.</p>
+          </article>
+
+          <article class="cmd-card searchable" data-category="organizar" data-keywords="/learn ensinar regra manual redacao">
+            <div class="cmd-top">
+              <code class="cmd-name">/learn</code>
+              <button class="copy-btn" type="button" data-copy="/learn">Copiar</button>
+            </div>
+            <h3>Anotar no seu manual</h3>
+            <p>Transforma uma correção que você acabou de fazer (“não use tal cor”, “escreva mais curto”) em regra fixa, após sua aprovação.</p>
+          </article>
+
+          <article class="cmd-card searchable" data-category="conferir" data-keywords="/antigravity-guide ajuda manual oficial">
+            <div class="cmd-top">
+              <code class="cmd-name">/antigravity-guide</code>
+              <button class="copy-btn" type="button" data-copy="/antigravity-guide ">Copiar</button>
+            </div>
+            <h3>Tirar dúvida sobre o próprio programa</h3>
+            <p>Consulta a documentação oficial do Antigravity para explicar configurações, atalhos e recursos sem achismo.</p>
+          </article>
+
+          <article class="cmd-card searchable" data-category="avancado" data-keywords="/goal /schedule /automation /swarm /generative_ui">
+            <div class="cmd-top">
+              <code class="cmd-name">/schedule</code> &amp; <code class="cmd-name">/goal</code>
+              <button class="copy-btn" type="button" data-copy="/schedule ">Copiar</button>
+            </div>
+            <h3>Agendar rotinas ou missões contínuas</h3>
+            <p><code>/goal</code> segue trabalhando até concluir uma meta longa; <code>/schedule</code> (ou <code>/automation</code> no App) programa lembretes e checagens recorrentes.</p>
+          </article>
+        </div>
+
+        <div class="mention-box">
+          <h3>Dois gestos simples que economizam muita explicação</h3>
+          <div class="grid-2">
+            <div>
+              <strong><code>@</code> (Arroba) para apontar arquivos</strong>
+              <p>Em vez de copiar e colar um texto gigante no chat, digite <code>@</code> e escolha o arquivo ou pasta. O agente lê direto na fonte na hora certa.</p>
+            </div>
+            <div>
+              <strong>Citar trecho (<kbd>Ctrl</kbd> + <kbd>L</kbd>)</strong>
+              <p>Selecione exatamente a frase de uma resposta que você quer corrigir e clique em <em>Quote</em>. Evita que ele reescreva o que já estava bom.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COMO PEDIR MELHOR -->
+    <section id="como-pedir" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-tag">05 · A arte do bom pedido</p>
+          <h2>Como passar uma pauta clara para o agente</h2>
+          <p class="section-intro">
+            Você não precisa falar em linguagem técnica. O segredo é dar o mesmo briefing que daria a um colega:
+            <strong>o que é, para quem é, o que evitar e como saber que ficou bom</strong>.
+          </p>
+        </header>
+
+        <div class="prompt-lab">
+          <div class="tab-bar" role="tablist" aria-label="Exemplos de pedido">
+            <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-tab="site">Criar um site</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="texto">Adaptar texto</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="revisao">Corrigir visual</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="pesquisa">Organizar arquivos</button>
+          </div>
+
+          <div id="prompt-panel" class="prompt-panel" role="tabpanel">
+            <!-- Preenchido via JS com fallback inicial -->
+            <div class="prompt-compare">
+              <div class="prompt-bad">
+                <span class="badge badge-red">Pedido vago (gera retrabalho)</span>
+                <p id="bad-prompt">“Cria um site legal sobre jornalismo para mim.”</p>
+              </div>
+              <div class="prompt-good">
+                <div class="prompt-good-head">
+                  <span class="badge badge-green">Pedido claro (acerta de primeira)</span>
+                  <button id="copy-good-prompt" class="copy-btn" type="button">Copiar modelo</button>
+                </div>
+                <p id="good-prompt">“Crie uma página leve para ler no celular explicando os 5 passos da apuração jornalística. Use fundo claro, letras grandes, linguagem direta e sem jargão técnico. No final, confira no navegador se nada ficou cortado na tela pequena.”</p>
+                <p id="prompt-why" class="prompt-why"><strong>Por que funciona:</strong> define público, formato (celular), estilo visual e pede conferência no final.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LIMITAÇÕES -->
+    <section id="limitacoes" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-tag">06 · Transparência e limites</p>
+          <h2>Quais são as limitações do Antigravity?</h2>
+          <p class="section-intro">
+            Saber exatamente onde a ferramenta trava ou exige cuidado evita frustração e garante que você não publique nada errado.
+          </p>
+        </header>
+
+        <div class="limits-grid">
+          <article class="limit-card searchable" data-keywords="memoria contexto limite conversa longa tokens esquecer">
+            <span class="limit-num">01</span>
+            <h3>A memória de cada conversa tem limite</h3>
+            <p>
+              Todo modelo trabalha com uma “janela de contexto” (como uma mesa de trabalho). Se uma conversa fica longa demais ou você joga dezenas de arquivos sem necessidade, o agente perde o foco, demora mais e gasta mais cota.
+            </p>
+            <p class="limit-fix"><strong>Como lidar:</strong> mude de assunto abrindo uma <em>Nova Conversa</em> ou use <code>/compact</code> quando o papo crescer muito.</p>
+          </article>
+
+          <article class="limit-card searchable" data-keywords="erro alucinacao inventar checagem apuracao fonte">
+            <span class="limit-num">02</span>
+            <h3>Ele pode errar ou “chutar” com confiança</h3>
+            <p>
+              Mesmo sendo avançado, o modelo pode supor um link, inventar um detalhe ou dizer que algo está alinhado sem ter olhado a tela.
+            </p>
+            <p class="limit-fix"><strong>Como lidar:</strong> trate como texto de estagiário apressado — peça para ele mostrar o que leu, testar de verdade e sempre dê a checagem final antes de publicar.</p>
+          </article>
+
+          <article class="limit-card searchable" data-keywords="sandbox seguranca permissao bloqueio rede internet arquivos">
+            <span class="limit-num">03</span>
+            <h3>Travas de segurança (Sandbox e Permissões)</h3>
+            <p>
+              Para proteger seu computador, comandos rodam isolados (no chamado <em>Terminal Sandbox</em>), sem acesso livre à internet nem a pastas sensíveis como chaves e senhas. Ações fora da pasta do projeto pedem sua autorização.
+            </p>
+            <p class="limit-fix"><strong>Como lidar:</strong> deixe no modo <em>Request Review</em> ou <em>Auto</em> e só libere acessos quando entender o que ele pediu para rodar.</p>
+          </article>
+
+          <article class="limit-card searchable" data-keywords="captcha robo login pagamento bloqueio acesso site">
+            <span class="limit-num">04</span>
+            <h3>Não passa por CAPTCHA, logins privados ou pagamentos</h3>
+            <p>
+              Se um site tiver verificação “não sou um robô”, exigir login pessoal sensível ou tela de pagamento, o Antigravity para imediatamente. Ele é proibido de burlar proteções.
+            </p>
+            <p class="limit-fix"><strong>Como lidar:</strong> quando ele avisar que travou num bloqueio assim, você mesmo faz o login ou resolve a etapa humana na tela e avisa para ele continuar.</p>
+          </article>
+
+          <article class="limit-card searchable" data-keywords="cota limite uso plano pro ultra free credito">
+            <span class="limit-num">05</span>
+            <h3>Uso limitado por cota do plano</h3>
+            <p>
+              Cada pedido consome cota conforme a complexidade do trabalho. Tarefas enormes, conversas gigantes ou vários agentes em paralelo (<code>/swarm</code>, <code>/boost</code>) consomem o limite mais rápido até o próximo ciclo de renovação.
+            </p>
+            <p class="limit-fix"><strong>Como lidar:</strong> faça pedidos objetivos, evite colar textos enormes à toa e use <code>/btw</code> para dúvidas rápidas.</p>
+          </article>
+
+          <article class="limit-card searchable" data-keywords="responsabilidade editorial autoria privacidade dados">
+            <span class="limit-num">06</span>
+            <h3>Não substitui seu critério editorial nem sua assinatura</h3>
+            <p>
+              O Antigravity não sabe se uma informação tem apuração suficiente, se fere a privacidade de uma fonte ou se o tom combina com o momento político ou institucional do seu veículo.
+            </p>
+            <p class="limit-fix"><strong>Como lidar:</strong> use regras claras (como manter neutralidade e separar projetos pessoais de projetos anônimos) e mantenha a palavra final.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. GLOSSÁRIO -->
+    <section id="glossario" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-tag">07 · Tradutor de termos</p>
+          <h2>Glossário rápido (do tecniquês para o português)</h2>
+          <p class="section-intro">
+            Sempre que alguém citar uma palavra estranha nesse universo, consulte aqui em 10 segundos.
+          </p>
+        </header>
+
+        <dl class="glossary-grid">
+          <div class="glossary-item searchable" data-keywords="prompt pedido briefing">
+            <dt>Prompt</dt>
+            <dd>É simplesmente o seu pedido ou instrução — o briefing que você escreve ou fala para o agente.</dd>
+          </div>
+
+          <div class="glossary-item searchable" data-keywords="contexto tokens janela memoria">
+            <dt>Contexto e Tokens</dt>
+            <dd><strong>Tokens</strong> são pedacinhos de palavras que a IA lê. <strong>Contexto</strong> é tudo o que cabe na mesa da conversa atual de uma só vez.</dd>
+          </div>
+
+          <div class="glossary-item searchable" data-keywords="repositorio github commit push">
+            <dt>Repositório (GitHub)</dt>
+            <dd>Uma pasta online com histórico de versões. Cada salvamento registrado lá chama <em>commit</em>; enviar para a nuvem é <em>push</em>.</dd>
+          </div>
+
+          <div class="glossary-item searchable" data-keywords="workspace pasta projeto">
+            <dt>Workspace</dt>
+            <dd>A pasta do computador onde o projeto está aberto. É o território onde o agente tem permissão natural para trabalhar.</dd>
+          </div>
+
+          <div class="glossary-item searchable" data-keywords="rules regras manual redacao gemini.md">
+            <dt>Rules (Regras)</dt>
+            <dd>Instruções permanentes (como “responda sempre em português do Brasil” ou “pense primeiro no celular”) que o agente segue em todo projeto.</dd>
+          </div>
+
+          <div class="glossary-item searchable" data-keywords="skills habilidades procedimentos">
+            <dt>Skills (Habilidades)</dt>
+            <dd>Manuais passo a passo que o agente só abre quando precisa fazer uma tarefa específica — assim não ocupa memória à toa.</dd>
+          </div>
+
+          <div class="glossary-item searchable" data-keywords="mcp plugin conector drive canva">
+            <dt>Plugin e MCP</dt>
+            <dd>Conectores que dão “braços” novos ao agente para conversar com outros serviços, como Google Drive, Docs, Canva ou WordPress.</dd>
+          </div>
+
+          <div class="glossary-item searchable" data-keywords="sandbox caixa areia seguranca">
+            <dt>Sandbox</dt>
+            <dd>Uma área isolada de testes. Impede que um comando apague arquivos importantes ou acesse a rede sem você saber.</dd>
+          </div>
+
+          <div class="glossary-item searchable" data-keywords="artifact artefato plano documento">
+            <dt>Artifact (Artefato)</dt>
+            <dd>Um documento estruturado — como um plano ou relatório — criado à parte da conversa para você revisar com calma.</dd>
+          </div>
+
+          <div class="glossary-item searchable" data-keywords="subagente browser research">
+            <dt>Subagente</dt>
+            <dd>Um auxiliar temporário que o agente principal chama para fazer uma tarefa focada (como testar o navegador ou pesquisar um monte de arquivos).</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 8. CHECKLIST INTERATIVO -->
+    <section id="checklist" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-tag">08 · Plano de treino</p>
+          <h2>Seu roteiro de primeiros passos na prática</h2>
+          <p class="section-intro">
+            Vá marcando conforme experimentar — o progresso fica salvo no navegador deste aparelho.
+          </p>
+        </header>
+
+        <div class="checklist-card">
+          <div class="progress-head">
+            <span id="progress-text">0 de 6 concluídos</span>
+            <button id="reset-checklist" class="text-btn" type="button">Reiniciar lista</button>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div id="progress-bar" class="progress-fill"></div>
+          </div>
+
+          <ul id="checklist-items" class="checklist-list">
+            <li>
+              <label>
+                <input type="checkbox" data-step="step-1" />
+                <span><strong>Abrir o Antigravity App</strong> e conferir se o perfil está confortável (ex.: <em>Knowledge Work</em> em Configurações).</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" data-step="step-2" />
+                <span><strong>Testar o ditado ou voz</strong> (<kbd>Ctrl</kbd> + <kbd>M</kbd> para ditar um pedido simples em português natural).</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" data-step="step-3" />
+                <span><strong>Usar <code>/plan</code> antes de uma edição</strong> para ver o passo a passo antes de qualquer arquivo ser alterado.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" data-step="step-4" />
+                <span><strong>Citar um arquivo com <code>@</code></strong> em vez de copiar o conteúdo todo para dentro da conversa.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" data-step="step-5" />
+                <span><strong>Fazer uma dúvida paralela com <code>/btw</code></strong> sem interromper o assunto principal.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" data-step="step-6" />
+                <span><strong>Ensinar uma preferência sua com <code>/learn</code></strong> depois de corrigir o agente em alguma resposta.</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Aprendendo Antigravity</strong>
+        <p>Guia didático pessoal para começar no Google Antigravity sem complicação.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://antigravity.google/docs/getting-started/" target="_blank" rel="noopener noreferrer">Documentação oficial (em inglês)</a>
+        <a href="#topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
